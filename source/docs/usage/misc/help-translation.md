@@ -90,6 +90,10 @@ Thank you to everyone who translated or reviewed a language!
 
 - [x] de-DE — Daniel Berg, @[minteral](https://github.com/minteral)
 
+### Hungarian
+
+- [x] hu-HU — Csaba Csanaki, [@cscsanaki](https://github.com/cscsanaki)
+
 ### Italian
 
 - [x] it-IT — @[lfasci](https://github.com/lfasci)
